@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Download the agent binary for Windows and Linux systems">
+    <title>Agent Download - agent.jezlol.xyz</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 2em;
+        }
+        
+        .subtitle {
+            color: #7f8c8d;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+        }
+        
+        h2 {
+            color: #34495e;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        .download-section {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 6px;
+            margin: 20px 0;
+        }
+        
+        .download-item {
+            margin: 15px 0;
+            padding: 15px;
+            background: white;
+            border: 1px solid #dee2e6;
+            border-radius: 4px;
+        }
+        
+        .download-item h3 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+        
+        .download-link {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 500;
+            transition: background 0.3s;
+        }
+        
+        .download-link:hover {
+            background: #2980b9;
+        }
+        
+        .warning {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        
+        .warning strong {
+            color: #856404;
+        }
+        
+        .checksum-link {
+            color: #3498db;
+            text-decoration: none;
+        }
+        
+        .checksum-link:hover {
+            text-decoration: underline;
+        }
+        
+        footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #dee2e6;
+            text-align: center;
+            color: #7f8c8d;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Agent Distribution</h1>
+        <p class="subtitle">Download the agent binary for your system</p>
+        
+        <div class="section">
+            <h2>About the Agent</h2>
+            <p>
+                This agent is a lightweight client application designed to be installed on end-user machines 
+                as part of a distributed system architecture. The agent facilitates secure communication 
+                between client devices and the central management platform, enabling remote monitoring, 
+                configuration management, and data collection capabilities.
+            </p>
+            <p>
+                The agent runs as a background service and maintains a persistent connection to ensure 
+                reliable operation and timely updates. It is designed with security and minimal resource 
+                consumption as primary considerations.
+            </p>
+        </div>
+        
+        <div class="section">
+            <h2>Downloads</h2>
+            <div class="download-section">
+                <div class="download-item">
+                    <h3>Windows (64-bit)</h3>
+                    <p>Compatible with Windows 10 and Windows 11</p>
+                    <a href="/agent-windows-amd64.exe" class="download-link" download>Download for Windows</a>
+                </div>
+                
+                <div class="download-item">
+                    <h3>Linux (64-bit)</h3>
+                    <p>Compatible with most modern Linux distributions</p>
+                    <a href="/agent-linux-amd64" class="download-link" download>Download for Linux</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="warning">
+            <strong>Security Notice:</strong> Before installing the agent, please verify the integrity 
+            of the downloaded file by checking its checksum against the values published in 
+            <a href="/checksums.txt" class="checksum-link">checksums.txt</a>. 
+            This ensures that the file has not been tampered with during download.
+        </div>
+        
+        <div class="section">
+            <h2>Installation</h2>
+            <p>
+                <strong>Windows:</strong> Run the downloaded executable with administrator privileges. 
+                The agent will install itself as a Windows service and start automatically.
+            </p>
+            <p>
+                <strong>Linux:</strong> Make the downloaded file executable (<code>chmod +x agent-linux-amd64</code>), 
+                then run it with appropriate permissions. For system-wide installation, copy it to 
+                <code>/usr/local/bin/</code> and configure it as a systemd service.
+            </p>
+        </div>
+        
+        <footer>
+            <p>This distribution site is hosted on Cloudflare Pages</p>
+            <p>For security concerns, please see <a href="/.well-known/security.txt">security.txt</a></p>
+        </footer>
+    </div>
+</body>
+</html>
