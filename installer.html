@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Download Monitor Agent installer files">
+    <title>Installer Files - agent.jezlol.xyz</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 2em;
+        }
+        
+        .subtitle {
+            color: #7f8c8d;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+        
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #3498db;
+            text-decoration: none;
+        }
+        
+        .back-link:hover {
+            text-decoration: underline;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+        }
+        
+        h2 {
+            color: #34495e;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+        }
+        
+        .file-list {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 6px;
+            margin: 20px 0;
+        }
+        
+        .file-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px;
+            background: white;
+            border: 1px solid #dee2e6;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+        
+        .file-item:last-child {
+            margin-bottom: 0;
+        }
+        
+        .file-info {
+            flex: 1;
+        }
+        
+        .file-name {
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+        
+        .file-path {
+            font-size: 0.9em;
+            color: #7f8c8d;
+            font-family: 'Courier New', monospace;
+        }
+        
+        .file-size {
+            font-size: 0.9em;
+            color: #7f8c8d;
+            margin-right: 15px;
+        }
+        
+        .download-link {
+            display: inline-block;
+            padding: 8px 16px;
+            background: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 500;
+            transition: background 0.3s;
+            white-space: nowrap;
+        }
+        
+        .download-link:hover {
+            background: #2980b9;
+        }
+        
+        .folder-header {
+            background: #e9ecef;
+            padding: 10px 15px;
+            border-radius: 4px;
+            margin-bottom: 15px;
+            font-weight: 600;
+            color: #495057;
+        }
+        
+        .info-box {
+            background: #e7f3ff;
+            border-left: 4px solid #3498db;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        
+        .info-box strong {
+            color: #2c3e50;
+        }
+        
+        code {
+            background: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+        }
+        
+        footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #dee2e6;
+            text-align: center;
+            color: #7f8c8d;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="/" class="back-link">← Back to main page</a>
+        
+        <h1>Installer Files</h1>
+        <p class="subtitle">Download Monitor Agent installer and related files</p>
+        
+        <div class="info-box">
+            <strong>Installation Instructions:</strong> Run <code>install.bat</code> as Administrator to install the Monitor Agent as a Windows Service. 
+            See <code>app/README.txt</code> for detailed instructions.
+        </div>
+        
+        <div class="section">
+            <h2>Root Files</h2>
+            <div class="file-list">
+                <div class="file-item">
+                    <div class="file-info">
+                        <div class="file-name">install.bat</div>
+                        <div class="file-path">installer_output/install.bat</div>
+                    </div>
+                    <div class="file-size">-</div>
+                    <a href="/installer_output/install.bat" class="download-link" download>Download</a>
+                </div>
+                
+                <div class="file-item">
+                    <div class="file-info">
+                        <div class="file-name">uninstall.bat</div>
+                        <div class="file-path">installer_output/uninstall.bat</div>
+                    </div>
+                    <div class="file-size">-</div>
+                    <a href="/installer_output/uninstall.bat" class="download-link" download>Download</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>Application Files (app/)</h2>
+            <div class="file-list">
+                <div class="file-item">
+                    <div class="file-info">
+                        <div class="file-name">MonitorAgent-Service.exe</div>
+                        <div class="file-path">installer_output/app/MonitorAgent-Service.exe</div>
+                    </div>
+                    <div class="file-size">-</div>
+                    <a href="/installer_output/app/MonitorAgent-Service.exe" class="download-link" download>Download</a>
+                </div>
+                
+                <div class="file-item">
+                    <div class="file-info">
+                        <div class="file-name">MonitorAgent-Register.exe</div>
+                        <div class="file-path">installer_output/app/MonitorAgent-Register.exe</div>
+                    </div>
+                    <div class="file-size">-</div>
+                    <a href="/installer_output/app/MonitorAgent-Register.exe" class="download-link" download>Download</a>
+                </div>
+                
+                <div class="file-item">
+                    <div class="file-info">
+                        <div class="file-name">MonitorAgent-Monitor.exe</div>
+                        <div class="file-path">installer_output/app/MonitorAgent-Monitor.exe</div>
+                    </div>
+                    <div class="file-size">-</div>
+                    <a href="/installer_output/app/MonitorAgent-Monitor.exe" class="download-link" download>Download</a>
+                </div>
+                
+                <div class="file-item">
+                    <div class="file-info">
+                        <div class="file-name">MonitorAgent-Status.exe</div>
+                        <div class="file-path">installer_output/app/MonitorAgent-Status.exe</div>
+                    </div>
+                    <div class="file-size">-</div>
+                    <a href="/installer_output/app/MonitorAgent-Status.exe" class="download-link" download>Download</a>
+                </div>
+                
+                <div class="file-item">
+                    <div class="file-info">
+                        <div class="file-name">shawl.exe</div>
+                        <div class="file-path">installer_output/app/shawl.exe</div>
+                    </div>
+                    <div class="file-size">-</div>
+                    <a href="/installer_output/app/shawl.exe" class="download-link" download>Download</a>
+                </div>
+                
+                <div class="file-item">
+                    <div class="file-info">
+                        <div class="file-name">install_service.py</div>
+                        <div class="file-path">installer_output/app/install_service.py</div>
+                    </div>
+                    <div class="file-size">-</div>
+                    <a href="/installer_output/app/install_service.py" class="download-link" download>Download</a>
+                </div>
+                
+                <div class="file-item">
+                    <div class="file-info">
+                        <div class="file-name">requirements.txt</div>
+                        <div class="file-path">installer_output/app/requirements.txt</div>
+                    </div>
+                    <div class="file-size">-</div>
+                    <a href="/installer_output/app/requirements.txt" class="download-link" download>Download</a>
+                </div>
+                
+                <div class="file-item">
+                    <div class="file-info">
+                        <div class="file-name">README.txt</div>
+                        <div class="file-path">installer_output/app/README.txt</div>
+                    </div>
+                    <div class="file-size">-</div>
+                    <a href="/installer_output/app/README.txt" class="download-link" download>Download</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>Download All Files</h2>
+            <div class="info-box">
+                <strong>Note:</strong> For complete installation, download all files maintaining the directory structure:
+                <ul style="margin-top: 10px; margin-left: 20px;">
+                    <li>Root: <code>install.bat</code>, <code>uninstall.bat</code></li>
+                    <li>app/: All files in the app directory</li>
+                </ul>
+            </div>
+        </div>
+        
+        <footer>
+            <p>This distribution site is hosted on Cloudflare Pages</p>
+            <p>For security concerns, please see <a href="/.well-known/security.txt">security.txt</a></p>
+        </footer>
+    </div>
+</body>
+</html>
